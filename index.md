@@ -10,9 +10,9 @@ series: Passionszeit 2023
 summary: "Was, wenn alles vorbei ist? Wenn es dunkel ist und ich ganz allein bin? Wenn ich nicht fertig werde mit all dem, was da auf mich zukommt? Was, wenn die Fragen und Zweifel ganz laut und die vertrauten Sicherheiten ganz weit weg sind? Was stärkt mich dann? Was trägt?"
 source: pfarrplaner
 source_id: "366@www.pfarrplaner.de"
-cover: cover.jpg
+cover: nacht-am-oelberg.jpg
 cover_alt: "Titelbild zur Predigt \"Nacht am Ölberg\"."
-audio: audio.mp3
+audio: nacht-am-oelberg.mp3
 audio_duration: "16:34"
 note: "Dieser Predigt ging eine Schriftlesung von Matthäus 27,33-54 voraus. Daraus ergeben sich die Bezüge und Zitate im Predigttext."
 legacy_id: 366
